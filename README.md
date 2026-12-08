@@ -1,4 +1,4 @@
-<img src="https://i.gyazo.com/2157f2fcb83b0b496878b8aa99fe5c46.png" alt="Me!" align="left" width="325px"/>
+<img src="https://github.com/user-attachments/assets/7281e9d2-a87f-4c6c-a8c8-74eba9602b8b" alt="Me!" align="left" width="325px"/>
 
 > Hey there, you snazzy lil' rapscallion! 
 >
